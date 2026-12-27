@@ -1,17 +1,22 @@
-# LingoHours — Make your language input count
+# Stillmark — Every hour leaves a mark
 
-Track how much time you spend watching, listening to, and reading content in your target languages.
+Stillmark is an open-source time tracker for language learners. Keep track of what you watch, listen to, and read, and see how your immersion adds up over time.
 
-LingoHours is built for people learning through comprehensible input, immersion, and extensive exposure. It's not a lesson app, flashcard tool, or course. It helps you record the time you spend engaging with a language and see how that exposure adds up over time.
+> [!NOTE]
+> **Status: Early development.** Stillmark is not yet ready for use.
 
-- **Track input from anywhere.** Log what you watch, listen to, and read, regardless of the platform or source.
-- **See your hours add up.** Visualize your total exposure, track your habits, and follow your progress over time.
-- **Learn your way.** Track multiple languages and the types of content you engage with.
+## Why Stillmark?
+
+Learning a language through immersion takes hundreds of hours. Progress happens gradually, and it can be difficult to see how far you've come.
+
+Stillmark makes that progress visible. You choose how to learn. Stillmark helps you keep track.
+
+## Features
+
+- **Track input from anywhere.** Log videos, podcasts, books, and more, regardless of the platform or source.
+- **See your hours add up.** Visualize your exposure, habits, and progress over time.
+- **Learn your way.** Track multiple languages and different types of input.
 - **Own your data.** Export your records, delete your account, or self-host your own instance.
-
-## Status
-
-Early development. The repository is being set up, and the app is not usable yet.
 
 ## Contributing
 
@@ -19,4 +24,4 @@ Suggestions, bug reports, and feedback are welcome.
 
 ## License
 
-LingoHours is licensed under the [GNU Affero General Public License v3.0](LICENSE).
+Stillmark is licensed under the [GNU Affero General Public License v3.0](LICENSE).
