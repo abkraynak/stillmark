@@ -6,7 +6,7 @@
     "dev": "node --watch src/server.ts",
     "build": "tsc",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run"
+    "test": "vitest run --dir src"
   },
   "dependencies": {
     "@stillmark/shared": "workspace:*",

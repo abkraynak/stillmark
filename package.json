@@ -7,12 +7,19 @@
     "node": "26.15.1"
   },
   "scripts": {
+    "lint": "eslint . --max-warnings 0",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
     "dev": "pnpm --filter @stillmark/shared build && pnpm -r --parallel dev",
     "build": "pnpm -r build",
     "typecheck": "pnpm --filter @stillmark/shared build && pnpm -r typecheck",
     "test": "pnpm --filter @stillmark/shared build && pnpm --filter @stillmark/api test"
   },
   "devDependencies": {
-    "typescript": "7.1.2"
+    "@eslint/js": "10.0.1",
+    "eslint": "10.17.0",
+    "prettier": "3.10.3",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.77.0"
   }
 }
